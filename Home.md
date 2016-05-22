@@ -58,12 +58,16 @@ $inject
 
  - grupa checkboxów: ng-change i metoda filtrujaca po wybranych checkboxach (z uzycie filtra )
 
+ - grupa radiobox: ng-model, ng-value
+
+ - ng-submit: 
 ## Style
 
 ### div
  - container
  - well
  - row
+ - alert alert-success
  - text-center
  - col-xs-4
  - checkbox, radio
