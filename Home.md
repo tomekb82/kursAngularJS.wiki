@@ -1,24 +1,24 @@
-### Zasięg 
+## Zasięg 
 
 - $parent
 
-### Binding
+## Binding
 
  - {{::nazwa_pola_modelu}} -jeżeli chcemy aby dane były na stałe zapisane i nie były odświeżane przy zmianie modelu
 
-### DI
+## DI
 
 $inject
 
-### Kontrolery
+## Kontrolery
 
  - wstrzykiwanie $scope lub nie (this -> Controller as)
 
  - zasięg zmiennej w funkcji - dotyczy konkretnego kontrolera
 
-### Dyrektywy
+## Dyrektywy
 
-#### Podstawowe
+### Podstawowe
 
  - ng-model
 
