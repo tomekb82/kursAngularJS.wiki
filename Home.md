@@ -52,6 +52,11 @@ $inject
  - ng-change, np. dla pola input checkbox(z ng-model, bez tego nie zadziala) - zmieniamy wartosc jakiegos pola w modelu (np. automatyczne dodawanie adresu email)
  - ng-disabled/ ng-readonly: blokowanie edytowalności pól na formularzu (np. na wartosc modelu boolean dla checkbox'a)
 
+ - ng-options (tylko dla <select>, musi być ng-model): np. "zmienna.name group by zmienna.type for zmienna as tablica_wartosci_modelu"  -z grupowaniem typow  obiektow
+
+ - ng-repeat
+
+ - grupa checkboxów: ng-change i metoda filtrujaca po wybranych checkboxach (z uzycie filtra )
 
 ## Style
 
@@ -61,6 +66,7 @@ $inject
  - row
  - text-center
  - col-xs-4
+ - checkbox, radio
 
 ### form
  - form-horizontal
