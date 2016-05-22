@@ -1,8 +1,10 @@
-$parent
+### Zasięg 
+
+- $parent
 
 ### Binding
 
-{{::nazwa_pola_modelu}} -jeżeli chcemy aby dane były na stałe zapisane i nie były odświeżane przy zmianie modelu
+ - {{::nazwa_pola_modelu}} -jeżeli chcemy aby dane były na stałe zapisane i nie były odświeżane przy zmianie modelu
 
 ### DI
 
@@ -15,6 +17,8 @@ $inject
  - zasięg zmiennej w funkcji - dotyczy konkretnego kontrolera
 
 ### Dyrektywy
+
+#### Podstawowe
 
  - ng-model
 
@@ -39,6 +43,8 @@ $inject
  - ng-style: propgramowe ustawianie styli CSS
 
  - ng-switch on = "nazwa_zmiennej"/ ng-switch-default / ng-switch-when="nazwa_wybranej_opcji" 
+
+### Zarządzanie formularzami
 
 ## Style
 
