@@ -17,3 +17,11 @@ $inject
 ### Dyrektywy
 
  - ng-init - zmienne o globalnym zakresie
+
+ - ng-bind
+
+ - ng-bind-template
+
+ - ng-bind-html: wyświetlanie HTML'a, naleleży pobrać moduł **angular-sanitize**  (.min.js) oraz dodać w zależnościach [ngSanitize]
+
+ 
