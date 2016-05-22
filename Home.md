@@ -46,13 +46,27 @@ $inject
 
 ### Zarządzanie formularzami
 
+ - <form> - dodaj flage 'novalidate' - nie walidowane dane przez przeglądarkę
+ - ng-model
+ - ng-focus,ng-blur - pojawianie się komunikatu w zależnosci czy wybierzemy pole
+ - ng-change, np. dla pola input checkbox(z ng-model, bez tego nie zadziala) - zmieniamy wartosc jakiegos pola w modelu (np. automatyczne dodawanie adresu email)
+ - ng-disabled/ ng-readonly: blokowanie edytowalności pól na formularzu (np. na wartosc modelu boolean dla checkbox'a)
+
+
 ## Style
 
 ### div
  - container
+ - well
  - row
  - text-center
  - col-xs-4
+
+### form
+ - form-horizontal
+
+ - div form-group
+ - div col-sm-x, input form-control
 
 ### select
  - form-control
