@@ -22,6 +22,8 @@ $inject
 
  - ng-bind-template
 
- - ng-bind-html: wyświetlanie HTML'a, naleleży pobrać moduł **angular-sanitize**  (.min.js) oraz dodać w zależnościach [ngSanitize]
+ - ng-bind-html: wyświetlanie HTML'a (np. w zmiennej kontrolera), naleleży pobrać moduł **angular-sanitize**  (.min.js) oraz dodać w zależnościach [ngSanitize]
+
+ - ng-include: dołączanie szablonów HTML do strony
 
  
