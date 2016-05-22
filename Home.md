@@ -28,5 +28,5 @@ $inject
 
  - ng-src: w <img> zamiast src
 
- - ng-class: jako parametr przyjmuje obiekt, np. ng-class="{first: $first, last: $last, middle: $middle}"
+ - ng-class: jako parametr przyjmuje obiekt, np. ng-class="{first: $first, last: $last, middle: $middle, strong: $odd, underscore: $even}"
  
