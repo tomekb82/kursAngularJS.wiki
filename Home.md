@@ -26,4 +26,7 @@ $inject
 
  - **ng-include**: dołączanie szablonów HTML do strony
 
+ - ng-src: w <img> zamiast src
+
+ - ng-class: jako parametr przyjmuje obiekt, np. ng-class="{first: $first, last: $last, middle: $middle}"
  
